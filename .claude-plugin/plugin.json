@@ -1,0 +1,10 @@
+{
+  "name": "docs-curator",
+  "version": "0.1.0",
+  "description": "Curate a large, read-only folder of documents into a deduplicated Markdown tree. Bundles docs-curator and its required companion skill, heavy-file-ingestion.",
+  "author": { "name": "bkbatchelor" },
+  "homepage": "https://github.com/bkbatchelor/claude-plugins",
+  "repository": "https://github.com/bkbatchelor/claude-plugins",
+  "license": "MIT",
+  "keywords": ["documents", "dedupe", "curation", "markdown", "pdf", "office"]
+}
