@@ -67,9 +67,9 @@ Exit code 0 means ready. Otherwise it names what is missing. Claude runs this ch
 
 The canonical copies of both skills live in [bkbatchelor/skills](https://github.com/bkbatchelor/skills). This repo holds a vendored copy.
 
-- Synced from commit `a196c62290938e90c56a810faeb531a9475f0692`.
-- Refresh with `scripts/sync-upstream.sh [ref]`. It overwrites `skills/`, so re-apply the local patch below afterwards if upstream has not merged it.
-- **Local patch (not yet merged upstream):** `docs-curator` looks for `ingest.py` in `$HEAVY_FILE_INGESTION_SCRIPT`, then the sibling `heavy-file-ingestion` folder, then `~/.claude/skills/`. Files changed: `skills/docs-curator/scripts/curate.py`, `SKILL.md` and `README.md`.
+- Synced from commit `41cf4b778749553d2ed7b22bbd9dc7faa5de500f`.
+- Refresh with `scripts/sync-upstream.sh [ref]`. It overwrites `skills/`.
+- `docs-curator` looks for `ingest.py` in `$HEAVY_FILE_INGESTION_SCRIPT`, then the sibling `heavy-file-ingestion` folder, then `~/.claude/skills/`. This is upstream now (bkbatchelor/skills#122), so the plugin carries no local patch.
 
 ## License
 
