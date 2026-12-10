@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "docs-curator",
-      "source": "./",
+      "source": "./plugins/docs-curator",
       "description": "Curate a large, read-only folder of documents into a deduplicated Markdown tree. Bundles heavy-file-ingestion."
     }
   ]
